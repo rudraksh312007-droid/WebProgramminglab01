@@ -1,0 +1,57 @@
+<!--
+  Name       : Rudraksh Garg
+  Roll No.   : 2026B15310483
+  Class      : Aiml 5
+  Experiment : 9
+-->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Product Grid</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f5f5f5; margin: 0;
+           padding: 15px; text-align: center; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+    .card { background-color: white; padding: 12px; border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+    p { color: #666; font-size: 13px; }
+    @media (max-width: 1024px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <h2>Responsive Product Grid</h2>
+  <div class="grid">
+    <div class="card">
+      <svg width="60" height="60"><rect width="60" height="60" rx="8" fill="#4a90d9"/></svg>
+      <h3>Product 1</h3>
+      <p>High-quality item with great features.</p>
+      <b>&#8377;499</b>
+    </div>
+    <div class="card">
+      <svg width="60" height="60"><rect width="60" height="60" rx="8" fill="#50b86c"/></svg>
+      <h3>Product 2</h3>
+      <p>Durable and stylish for daily use.</p>
+      <b>&#8377;799</b>
+    </div>
+    <div class="card">
+      <svg width="60" height="60"><rect width="60" height="60" rx="8" fill="#e8a33d"/></svg>
+      <h3>Product 3</h3>
+      <p>Lightweight and comfortable.</p>
+      <b>&#8377;1,299</b>
+    </div>
+    <div class="card">
+      <svg width="60" height="60"><rect width="60" height="60" rx="8" fill="#d9655a"/></svg>
+      <h3>Product 4</h3>
+      <p>Trendy design with premium quality.</p>
+      <b>&#8377;999</b>
+    </div>
+  </div>
+</body>
+</html>
